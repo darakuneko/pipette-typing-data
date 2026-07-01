@@ -1,0 +1,36 @@
+Pipette Typing Data
+===================
+
+This repository redistributes curated sentence data from the Tatoeba Project.
+
+Source
+------
+Tatoeba.org and its contributors — https://tatoeba.org
+
+License
+-------
+The sentence data originates from Tatoeba and is provided under two licenses,
+depending on the individual sentence, mirrored per language pack:
+
+- Public Domain (CC0 1.0) — https://creativecommons.org/publicdomain/zero/1.0/
+    Packs: english, bangla, kabyle, russian
+- Creative Commons Attribution 2.0 France (CC BY 2.0 FR)
+    — https://creativecommons.org/licenses/by/2.0/fr/
+    Packs: all other languages
+
+Attribution (CC BY 2.0 FR)
+--------------------------
+Sentences in the CC BY 2.0 FR packs are © Tatoeba.org and its contributors and
+are used under the CC BY 2.0 FR license linked above. Credit: "Tatoeba.org and
+its contributors".
+
+Modifications
+-------------
+These packs are a curated, modified snapshot of Tatoeba data, not the original
+corpus. For each language the data was: filtered to native and/or approved
+sentences, filtered by length (10–80 characters), de-duplicated, sorted, and
+truncated to at most 3000 sentences. No sentence text was altered.
+
+This NOTICE satisfies the attribution requirement of CC BY 2.0 FR at the point
+of redistribution. Downstream applications additionally surface a collective
+credit in their About/legal screens.
