@@ -16,7 +16,11 @@ tatoeba/<language>.json    # { "name": "<language>", "words": ["sentence", ...] 
 
 Each `words` entry is a full sentence (not a single word). Files are UTF-8, with
 sentences trimmed, de-duplicated, length-filtered (10–80 characters), sorted,
-and capped at 3000 per language.
+and capped at 10000 per language.
+
+The `japanese_hiragana` and `japanese_katakana` packs are kana renderings of
+Japanese sentences, derived from Tatoeba's furigana transcriptions (reviewed or
+high-confidence readings only) and converted to a single kana script.
 
 ## Consumption contract
 

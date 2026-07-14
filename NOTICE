@@ -29,7 +29,13 @@ Modifications
 These packs are a curated, modified snapshot of Tatoeba data, not the original
 corpus. For each language the data was: filtered to native and/or approved
 sentences, filtered by length (10–80 characters), de-duplicated, sorted, and
-truncated to at most 3000 sentences. No sentence text was altered.
+truncated to at most 10000 sentences. Except for the kana packs below, no
+sentence text was altered.
+
+The japanese_hiragana and japanese_katakana packs are derived works: Japanese
+sentences were rendered to kana using Tatoeba's furigana transcriptions
+(reviewed or high-confidence readings only) and converted to a single kana
+script (hiragana or katakana).
 
 This NOTICE satisfies the attribution requirement of CC BY 2.0 FR at the point
 of redistribution. Downstream applications additionally surface a collective
